@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokmanwar Agencies Order Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Custom style to adjust card background */
+    .custom-card-bg {
+      background-color: #2c3034 !important; /* Lighter shade of dark gray */
+    }
+  </style>
+</head>
+<body class="bg-dark">
+
+  <div class="container-fluid pt-4 text-center">
+    <h2 class="fw-bold mb-1">LOKMANWAR AGENCIES</h2>
+    <div class="text-warning fw-bold mb-2 small">SHOP NO 3, NEW SANTKRUPA MARKET NEAR GURUDWARA POLICE CHAUKI NANDED</div>
+    <span class="badge bg-warning text-dark rounded-pill px-3 py-1">Retailer & Pharmacy Supply Chain Portal</span>
+  </div>
+
+  <hr class="border-warning border-2 opacity-100 my-4 mx-3">
+
+  <div class="container-fluid px-4 mb-5">
+    
+    <!-- Top Filter Card -->
+    <div class="card mb-4 custom-card-bg">
+      <div class="card-body row align-items-center">
+        <div class="col-md-4 mb-3 mb-md-0">
+          <label class="form-label text-warning small fw-bold text-uppercase">Select Retailer / Pharmacy</label>
+          <select id="retailerSelect" class="form-select form-select-sm p-2">
+            <option value="">-- Choose Retailer --</option>
+            <option value="1">Pharmacy A</option>
+            <option value="2">Pharmacy B</option>
+          </select>
+        </div>
+        <div class="col-md-4 mb-3 mb-md-0">
+          <label class="form-label text-warning small fw-bold text-uppercase">Payment Mode</label>
+          <select id="paymentSelect" class="form-select form-select-sm p-2">
+            <option value="">-- Choose Payment --</option>
+            <option value="cash">Cash</option>
+            <option value="credit">Credit</option>
+            <option value="upi">UPI</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label text-warning small fw-bold text-uppercase">Order Brought By</label>
+          <select id="personSelect" class="form-select form-select-sm p-2">
+            <option value="">-- Select Person --</option>
+            <option value="sales1">Sales Executive 1</option>
+            <option value="sales2">Sales Executive 2</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="row g-4 mb-4">
+      
+      <!-- Item 1 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">Glucon-D</h6>
+          <div class="small text-secondary mb-3">glucose powder</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+              <option>100g</option>
+              <option>250g</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">laxmanrekha</h6>
+          <div class="small text-secondary mb-3">cockroach chalk</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">zandu balm</h6>
+          <div class="small text-secondary mb-3">pain relief balm</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">zinda tilismath</h6>
+          <div class="small text-secondary mb-3">Supplement</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">Fogg</h6>
+          <div class="small text-secondary mb-3">perfume</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">White Tone</h6>
+          <div class="small text-secondary mb-3">face powder</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">White Tone</h6>
+          <div class="small text-secondary mb-3">face cream</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="col-xl-3 col-lg-4 col-md-6">
+        <div class="card h-100 p-3 custom-card-bg">
+          <h6 class="fw-bold mb-0">all out</h6>
+          <div class="small text-secondary mb-3">mosquito repellant</div>
+          <div class="mb-3">
+            <label class="form-label text-warning small fw-bold text-uppercase">Pack / Size</label>
+            <select class="form-select form-select-sm">
+              <option>-- Select Size --</option>
+            </select>
+          </div>
+          <div class="row g-2">
+            <div class="col-4">
+              <label class="form-label text-warning small fw-bold text-uppercase">Qty</label>
+              <input type="number" class="form-control form-control-sm text-center" value="0" min="0">
+            </div>
+            <div class="col-8">
+              <label class="form-label text-warning small fw-bold text-uppercase">Scheme</label>
+              <select class="form-select form-select-sm">
+                <option>-- Select Scheme --</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Submit Button -->
+    <div class="d-flex justify-content-end pb-5">
+      <button id="generateOrderBtn" class="btn btn-warning text-dark fw-bold rounded-pill px-5 py-2 shadow-sm">GENERATE ORDER</button>
+    </div>
+
+  </div>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('generateOrderBtn').addEventListener('click', async function (e) {
+      e.preventDefault();
+
+      const retailerEl = document.getElementById('retailerSelect');
+      const paymentEl = document.getElementById('paymentSelect');
+      const personEl = document.getElementById('personSelect');
+
+      const retailer = retailerEl.value;
+      const payment = paymentEl.value;
+      const person = personEl.value;
+
+      if (!retailer || !payment || !person) {
+        alert("Validation Error: Please select Retailer, Payment Mode, and Order Brought By before generating the order.");
+        return;
+      }
+
+      const retailerText = retailerEl.options[retailerEl.selectedIndex].text;
+      const personText = personEl.options[personEl.selectedIndex].text;
+
+      // Collect every product card where Qty is greater than 0
+      const cards = document.querySelectorAll('.row.g-4.mb-4 > div .card');
+      const selectedItems = [];
+      let totalQuantity = 0;
+
+      cards.forEach((card) => {
+        const name = card.querySelector('h6')?.textContent.trim() || 'Item';
+        const sizeSelect = card.querySelectorAll('select')[0];
+        const schemeSelect = card.querySelectorAll('select')[1];
+        const qtyInput = card.querySelector('input[type="number"]');
+
+        const qty = parseInt(qtyInput?.value || '0', 10);
+        if (qty > 0) {
+          const sizeText = sizeSelect && sizeSelect.selectedIndex > 0 ? ` (${sizeSelect.value})` : '';
+          const schemeText = schemeSelect && schemeSelect.selectedIndex > 0 ? ` [${schemeSelect.value}]` : '';
+          selectedItems.push(`${name}${sizeText}${schemeText} x${qty}`);
+          totalQuantity += qty;
+        }
+      });
+
+      if (selectedItems.length === 0) {
+        alert("Please enter Qty greater than 0 for at least one item.");
+        return;
+      }
+
+      const payload = {
+        customer: `${retailerText} | ${personText} | ${payment.toUpperCase()}`,
+        item: selectedItems.join(', '),
+        quantity: totalQuantity,
+        total: 0
+      };
+
+      try {
+        const res = await fetch('/api/orders', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) {
+          alert("Error saving order: " + (data.error || "Server error"));
+          return;
+        }
+
+        alert("Success! Order generated for Lokmanwar Agencies.");
+      } catch (err) {
+        console.error(err);
+        alert("Network error: Could not reach server.");
+      }
+    });
+  </script>
+</body>
+</html>
